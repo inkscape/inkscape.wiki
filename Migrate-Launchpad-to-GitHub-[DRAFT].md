@@ -5,8 +5,8 @@ Work plan for MINIMAL VIABLE PRODUCT to start committing code to GitHub:
  - [x] Finish syncing history into `bzr-original`
  - [x] Update `master` with notes about what is going on and remove source code from `master`
  - [x] Synchronize tags (help needed)
+ - [x] Add the latest release (and maybe others) binaries
  - [ ] Improve `.gitignore` and consider rewriting `bzr-original` history with it (replay each commit)
- - [ ] Add the latest release (and maybe others) binaries
 
 Plan to cutover and start developing using github:
 
