@@ -11,7 +11,7 @@ Work plan for MINIMAL VIABLE PRODUCT to start committing code to GitHub:
 Plan to cutover and start developing using github:
 
  - [ ] Add a GitHub-friendly README.md to the `bzr-original` branch here
- - [ ] Take the latest git commit here and commit to bzr (the only difference will be `README.md', `.gitignore` and maybe `.gitattributes`) this is for historical/accountability purposes
+ - [ ] Take the latest git commit here and commit to bzr (the only difference will be `README.md`, `.gitignore` and maybe `.gitattributes`) this is for historical/accountability purposes
  - [ ] Make Launchpad/bzr readonly
  - [ ] Delete the `master` branch here and rename `bzr-original` to `master`
 
