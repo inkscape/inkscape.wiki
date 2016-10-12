@@ -32,6 +32,7 @@ git commit --all --author="$COMMITTER" --date="$TIMESTAMP" --message="$REVNO: $M
 ## Periodic updating
 
 ```bash
+bzr update
 git checkout bzr-original
 git pull origin bzr-original
 REVNO=$(git log -1 --format=%s | sed -ne 's/:.*//p')
